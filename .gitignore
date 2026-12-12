@@ -26,3 +26,9 @@ generate_concepts.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+.claude/
+.gemini/
+.mcp.json
+CLAUDE.md
+AGENTS.md
+boost.json
